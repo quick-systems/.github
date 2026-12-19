@@ -33,7 +33,9 @@ The payment layer for **Discord servers and websites**.
 
 Members buy roles and digital goods with `/buy`, or a visitor clicks an
 embedded checkout button on any page. Delivery is automatic: the bot grants the
-role and DMs the buyer, and your own backend gets a signed webhook.
+role and DMs the buyer, and your own backend gets a signed webhook. Tips with
+fundraising goals, role subscriptions, discount codes, affiliates and product
+pages are built in, each with a guided setup.
 
 </td>
 <td width="50%" valign="top">
@@ -43,8 +45,9 @@ role and DMs the buyer, and your own backend gets a signed webhook.
 A ready made **storefront for Minecraft servers**.
 
 Create a shop, add items, share the link. A player buys a rank on the web and
-the plugin runs the command in game a few seconds later. Themeable, and it
-handles proxy networks.
+the plugin runs the command in game a few seconds later. 23 themes, 19
+languages, 13 currencies, custom domains, team invites through Discord, catalog
+import from Tebex and CraftingStore, and it handles proxy networks.
 
 </td>
 </tr>
@@ -60,6 +63,19 @@ schedule.
 We never hold a balance. There is no payout queue to wait on, no float, and no
 custody risk. You are the merchant of record for your own sales.
 
+## Plans
+
+Start free. Lower fees as you grow. One plan covers both products.
+
+| | Free | Pro | Network |
+|---|---|---|---|
+| Fee per sale | 5% | 1.5% | 0% |
+| Price | Free | $12 a month | $29 a month |
+| quickshop shops | Up to 10 | Up to 10 | Unlimited |
+| Sales history | 30 days | 90 days | 365 days |
+| Pro themes and a custom domain | | Yes | Yes |
+| Priority support | | | Yes |
+
 ## Open source
 
 Everything we build is open source. Both products, the plugin, the bot and the
@@ -69,12 +85,10 @@ themes all live here in full.
 |---|---|
 | [**quickshop**](https://github.com/quick-systems/quickshop) | The quickshop web app: storefronts, dashboard, and the delivery API the plugin talks to. |
 | [**minecraft-plugin**](https://github.com/quick-systems/minecraft-plugin) | The in game half of quickshop. Polls the delivery API and runs the purchase commands on your server, proxy networks included. |
-| [**quickshop-themes**](https://github.com/quick-systems/quickshop-themes) | Community CSS themes for storefronts. A theme is just CSS overriding a documented set of custom properties. See [SPEC.md](https://github.com/quick-systems/quickshop-themes/blob/main/SPEC.md), then open a PR. |
+| [**quickshop-themes**](https://github.com/quick-systems/quickshop-themes) | Community themes for storefronts. A theme is a `theme.json` of design tokens plus optional, strictly checked CSS. See [SPEC.md](https://github.com/quick-systems/quickshop-themes/blob/main/SPEC.md), then open a PR. |
 | [**quickpay**](https://github.com/quick-systems/quickpay) | The quickpay web app: Stripe Connect onboarding, hosted checkout, seller dashboard and outgoing webhooks. |
 | [**quickpay-bot**](https://github.com/quick-systems/quickpay-bot) | The Discord half of quickpay. discord.js v14 with Components V2, handling `/buy`, role grants and buyer DMs. |
-
-A repo may still 404 while it is being prepared for release. It gets opened as
-soon as it is ready, not before.
+| [**quickpay-trailer**](https://github.com/quick-systems/quickpay-trailer) | The quickpay relaunch trailer, cut to the beat in Remotion from the product's own components. |
 
 ## Contributing a theme
 
@@ -83,14 +97,15 @@ The lowest friction way to ship something here:
 ```
 themes/
   your-theme-id/
-    theme.json    # name, author, version, description
-    style.css     # scope everything under .qs-store
-    preview.png   # optional
+    theme.json    # meta (name, author, version) and design tokens
+    style.css     # may be empty; scope everything under .qs-store
 ```
 
 Open a pull request against
-[quickshop-themes](https://github.com/quick-systems/quickshop-themes). Merged
-themes sync into the app and become selectable on every shop.
+[quickshop-themes](https://github.com/quick-systems/quickshop-themes), or build
+the theme in quickshop's theme editor and submit it from there, which opens the
+pull request for you. Merged themes sync into the app and become selectable on
+every shop.
 
 ## Support
 
