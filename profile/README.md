@@ -34,8 +34,9 @@ The payment layer for **Discord servers and websites**.
 Members buy roles and digital goods with `/buy`, or a visitor clicks an
 embedded checkout button on any page. Delivery is automatic: the bot grants the
 role and DMs the buyer, and your own backend gets a signed webhook. Tips with
-fundraising goals, role subscriptions, discount codes, affiliates and product
-pages are built in, each with a guided setup.
+fundraising goals, role subscriptions, discount codes, product pages and, on Pro
+and Network, affiliates are built in, each with a guided setup. The bot, the
+buyer pages and the dashboard speak 19 languages.
 
 </td>
 <td width="50%" valign="top">
@@ -46,8 +47,9 @@ A ready made **storefront for Minecraft servers**.
 
 Create a shop, add items, share the link. A player buys a rank on the web and
 the plugin runs the command in game a few seconds later. 23 themes, 19
-languages, 13 currencies, custom domains, team invites through Discord, catalog
-import from Tebex and CraftingStore, and it handles proxy networks.
+languages, 13 currencies, custom domains, team invites by email or Discord
+username, catalog import from Tebex and CraftingStore, and it handles proxy
+networks.
 
 </td>
 </tr>
@@ -57,8 +59,8 @@ import from Tebex and CraftingStore, and it handles proxy networks.
 
 Every payment is created on the **seller's own Stripe account** using Connect
 direct charges. Stripe takes its processing fee, we take a small application
-fee, and Stripe pays the remainder straight to the seller's bank on its normal
-schedule.
+fee (none on Network), and Stripe pays the remainder straight to the seller's
+bank on its normal schedule.
 
 We never hold a balance. There is no payout queue to wait on, no float, and no
 custody risk. You are the merchant of record for your own sales.
@@ -71,15 +73,18 @@ Start free. Lower fees as you grow. One plan covers both products.
 |---|---|---|---|
 | Fee per sale | 5% | 1.5% | 0% |
 | Price | Free | $12 a month | $29 a month |
-| quickshop shops | Up to 10 | Up to 10 | Unlimited |
-| Sales history | 30 days | 90 days | 365 days |
+| quickshop shops | 1 | 5 | Unlimited |
+| quickpay Discord servers | 1 | 3 | Unlimited |
+| quickpay websites | 1 | 5 | Unlimited |
+| Team members | None | 3 | 15 |
+| Sales charts | 30 days | 90 days | 365 days |
 | Pro themes and a custom domain | | Yes | Yes |
 | Priority support | | | Yes |
 
-## Open source
+## Source code
 
-Everything we build is open source. Both products, the plugin, the bot and the
-themes all live here in full.
+The source of everything we build is public. Both products, the plugin, the bot
+and the themes all live here in full. quickpay and quickpay-bot are proprietary, all rights reserved.
 
 | Repo | What it is |
 |---|---|
@@ -89,6 +94,7 @@ themes all live here in full.
 | [**quickpay**](https://github.com/quick-systems/quickpay) | The quickpay web app: Stripe Connect onboarding, hosted checkout, seller dashboard and outgoing webhooks. |
 | [**quickpay-bot**](https://github.com/quick-systems/quickpay-bot) | The Discord half of quickpay. discord.js v14 with Components V2, handling `/buy`, role grants and buyer DMs. |
 | [**quickpay-trailer**](https://github.com/quick-systems/quickpay-trailer) | The quickpay relaunch trailer, cut to the beat in Remotion from the product's own components. |
+| [**quickshop-trailer**](https://github.com/quick-systems/quickshop-trailer) | The quickshop launch ads, ten films made in Remotion with the real storefront, dashboard and checkout components. |
 
 ## Contributing a theme
 
