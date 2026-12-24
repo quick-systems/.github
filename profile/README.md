@@ -84,7 +84,10 @@ Start free. Lower fees as you grow. One plan covers both products.
 ## Source code
 
 The source of everything we build is public. Both products, the plugin, the bot
-and the themes all live here in full. quickpay and quickpay-bot are proprietary, all rights reserved.
+and the themes all live here in full. quickshop and minecraft-plugin are under
+PolyForm Noncommercial: use the code for anything except making money. Every
+server may run the plugin with quickshop, also one that earns money. quickpay and
+quickpay-bot are proprietary, all rights reserved.
 
 | Repo | What it is |
 |---|---|
